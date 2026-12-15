@@ -1,0 +1,23 @@
+{
+  "name": "movie-quote-quiz",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "电影台词猜猜乐 - 200 道经典华语电影选择题 + 毛玻璃海报墙（React + Vite）",
+  "scripts": {
+    "dev": "vite",
+    "build:bank": "node scripts/build-question-bank.mjs",
+    "check:bank": "node scripts/validate-question-bank.mjs",
+    "build:single": "node scripts/build-single-file.mjs",
+    "build": "npm run build:bank && npm run check:bank && vite build && npm run build:single",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

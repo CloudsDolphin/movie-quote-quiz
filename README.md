@@ -1,4 +1,4 @@
-# -# 电影台词猜猜乐 · CINEMA QUOTE QUIZ
+# 电影台词猜猜乐 · CINEMA QUOTE QUIZ
 
 > 一句台词，唤醒一部电影。你能猜中多少？
 

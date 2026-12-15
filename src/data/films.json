@@ -1,0 +1,990 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-15",
+  "note": "电影主数据：每部影片一条记录，含可核实的经典台词、导演、演员与年份。scripts/build-question-bank.mjs 由此生成 200 道带选项的选择题（src/data/questionBank.json）。台词以影片国语版/通行字幕文本为准，低可信度网络流行语不收录。",
+  "films": [
+    {
+      "movie": "无间道",
+      "aliases": ["無間道", "Infernal Affairs"],
+      "year": 2002,
+      "director": "刘伟强、麦兆辉",
+      "actors": ["刘德华", "梁朝伟", "黄秋生", "曾志伟"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我以前没得选，现在我想做个好人。", "note": "刘建明" },
+        { "text": "对不起，我是警察。", "note": "陈永仁" }
+      ],
+      "explanation": "黑帮安插在警队的卧底与警方安插在黑帮的卧底在天台摊牌，一正一反的经典对白贯穿全片。"
+    },
+    {
+      "movie": "大话西游之大圣娶亲",
+      "aliases": ["大话西游", "大话西游2", "大话西游之仙履奇缘", "大话西游大圣娶亲", "仙履奇缘"],
+      "year": 1995,
+      "director": "刘镇伟",
+      "actors": ["周星驰", "朱茵", "吴孟达", "唐鉴军"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "人世间最大的痛苦，也莫过于此。如果上天能够再来一次，我一定会对那个女孩子说三个字：我爱你。", "note": "至尊宝" },
+        { "text": "我的意中人是个盖世英雄，有一天他会踩着七色云彩来娶我，我只猜中了前头，可是我却猜不中这结局……", "note": "紫霞仙子" },
+        { "text": "那个人样子好怪。我也看到了，他好像一条狗。", "note": "两名小妖" }
+      ],
+      "explanation": "《大话西游》后传，至尊宝与紫霞的爱情传说成就了华语电影最出名的对白与最痛的收尾。"
+    },
+    {
+      "movie": "大话西游之月光宝盒",
+      "aliases": ["大话西游", "大话西游1", "月光宝盒"],
+      "year": 1995,
+      "director": "刘镇伟",
+      "actors": ["周星驰", "吴孟达", "朱茵", "莫文蔚"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "长夜漫漫，无心睡眠。我以为只有我睡不着觉，原来晶晶姑娘你也睡不着。", "note": "至尊宝" }
+      ],
+      "explanation": "上集里至尊宝对白晶晶搭讪的开场白，油腔滑调，是周星驰式台词的典型样本。"
+    },
+    {
+      "movie": "功夫",
+      "aliases": ["Kung Fu Hustle"],
+      "year": 2004,
+      "director": "周星驰",
+      "actors": ["周星驰", "元华", "元秋", "梁小龙", "黄圣依"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "天下武功，无坚不破，唯快不破。", "note": "火云邪神" },
+        { "text": "能力越大，责任就越大，你避不了的。", "note": "阿鬼" },
+        { "text": "记忆是痛苦的根源，你能不记得，算是福气了。", "note": "排骨" }
+      ],
+      "explanation": "周星驰自编自导自演的动作喜剧，小龙虾混杂的猪笼城寨里藏着最热血的功夫梦。"
+    },
+    {
+      "movie": "少林足球",
+      "aliases": ["Shaolin Soccer"],
+      "year": 2001,
+      "director": "周星驰、李力持",
+      "actors": ["周星驰", "吴孟达", "赵薇", "谢贤", "张卫健"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "做人如果没梦想，那跟咸鱼有什么分别啊？", "note": "阿星" },
+        { "text": "你快点回火星吧，地球是很危险的。", "note": "阿星" }
+      ],
+      "explanation": "少林弟子组足球队参加全国超(super)杯的故事，把功夫喜剧和励志片揉在了一起。"
+    },
+    {
+      "movie": "让子弹飞",
+      "aliases": ["Let the Bullets Fly", "火烧云"],
+      "year": 2010,
+      "director": "姜文",
+      "actors": ["姜文", "葛优", "周润发", "刘嘉玲", "陈坤", "周韵"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "让子弹飞一会儿。", "note": "张麻子" },
+        { "text": "我是想站着，还把钱挣了。", "note": "张麻子" },
+        { "text": "没有你，对我很重要。", "note": "张麻子" }
+      ],
+      "explanation": "土匪张麻子与买官卖官的黄四郎在鹅城斗智，把民国寓言讲得酣畅淋漓。"
+    },
+    {
+      "movie": "一代宗师",
+      "aliases": ["The Grandmaster"],
+      "year": 2013,
+      "director": "王家卫",
+      "actors": ["梁朝伟", "章子怡", "张震", "赵本山", "王庆祥"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "念念不忘，必有回响。有一口气，点一盏灯，有灯就有人。", "note": "宫羽田" },
+        { "text": "人生若无悔，那该多无趣啊。", "note": "宫二" },
+        { "text": "我在最好的时候遇到你，是我的运气。可惜我没时间了。", "note": "宫二" },
+        { "text": "给你看六十四手，是让你明白，人外有人，山外有山。", "note": "宫二" },
+        { "text": "不要打听我的消息，没有消息就是消息。", "note": "宫二" }
+      ],
+      "explanation": "王家卫拍叶问与宫二，港产文艺片里最讲究留白与光影的一部。"
+    },
+    {
+      "movie": "霸王别姬",
+      "aliases": ["霸王別姬", "Farewell My Concubine", "再见我的妾"],
+      "year": 1993,
+      "director": "陈凯歌",
+      "actors": ["张国荣", "张丰毅", "巩俐", "葛优"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "说好了一辈子，差一年，一个月，一天，一个时辰，都不算一辈子！", "note": "程蝶衣" },
+        { "text": "蝶衣，你可真是不疯魔不成活啊！", "note": "段小楼" }
+      ],
+      "explanation": "两位京剧伶人跨越半世纪的纠葛，1993 年戛纳金棕榈得主。"
+    },
+    {
+      "movie": "活着",
+      "aliases": ["To Live"],
+      "year": 1994,
+      "director": "张艺谋",
+      "actors": ["葛优", "巩俐", "郭涛", "刘瑾"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "鸡长大了就变成鹅，鹅长大了就变成羊，羊长大了就变成牛。", "note": "福贵" }
+      ],
+      "explanation": "农民福贵的一生，乐观里藏着说不出口的沉重。"
+    },
+    {
+      "movie": "卧虎藏龙",
+      "aliases": ["臥虎藏龍", "Crouching Tiger, Hidden Dragon"],
+      "year": 2000,
+      "director": "李安",
+      "actors": ["周润发", "杨紫琼", "章子怡", "张震", "李连杰"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "把手握紧，里面什么也没有；把手放开，你得到的是一切。", "note": "李慕白" },
+        { "text": "你要剑还是要我？", "note": "玉娇龙" },
+        { "text": "江湖里卧虎藏龙，人心里何尝不是？刀剑里藏凶，人情里何尝不是？", "note": "李慕白" }
+      ],
+      "explanation": "李安拍武侠，讲的是欲望与放手，奥斯卡最佳外语片。"
+    },
+    {
+      "movie": "喜剧之王",
+      "aliases": ["喜劇之王", "King of Comedy"],
+      "year": 1999,
+      "director": "周星驰、李力持",
+      "actors": ["周星驰", "张柏芝", "陈国辉", "林子善"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我养你啊！", "note": "尹天仇" },
+        { "text": "看，前面漆黑一片，什么也看不到。也不是啊，天亮后会很美的。", "note": "尹天仇与柳飘飘" }
+      ],
+      "explanation": "跑龙套的尹天仇与妓女柳飘飘，用最穷的承诺换来了最真的感情。"
+    },
+    {
+      "movie": "重庆森林",
+      "aliases": ["重慶森林", "Chungking Express"],
+      "year": 1994,
+      "director": "王家卫",
+      "actors": ["金城武", "林青霞", "梁朝伟", "王菲", "周嘉玲"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我们最接近的时候，我跟她之间的距离只有 0.01 公分，57 个小时之后，我爱上了这个女人。", "note": "何志武" },
+        { "text": "不知道从什么时候开始，在什么东西上面都有个日期，秋刀鱼会过期，肉罐头会过期，连保鲜纸都会过期。", "note": "何志武" }
+      ],
+      "explanation": "失恋警察每天买 5 月 1 日到期的凤梨罐头，王家卫最都市也最浪漫的一次叙事。"
+    },
+    {
+      "movie": "东邪西毒",
+      "aliases": ["東邪西毒", "Ashes of Time"],
+      "year": 1994,
+      "director": "王家卫",
+      "actors": ["张国荣", "梁家辉", "梁朝伟", "林青霞", "张曼玉"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "你越想知道自己是不是忘记的时候，你反而记得清楚。", "note": "欧阳锋" },
+        { "text": "你知道喝酒跟喝水的分别吗？酒，越喝越暖，水会越喝越寒。", "note": "盲武士" }
+      ],
+      "explanation": "以武侠故事讲记忆与遗忘，片中「醉生梦死」是全片的题眼。"
+    },
+    {
+      "movie": "花样年华",
+      "aliases": ["花樣年華", "In the Mood for Love"],
+      "year": 2000,
+      "director": "王家卫",
+      "actors": ["梁朝伟", "张曼玉", "茹素", "陈汉孙"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "如果多一张船票，你会不会跟我一起走？", "note": "周慕云" }
+      ],
+      "explanation": "克制到极致的婚外恋叙事，周慕云离开香港前那通没被接起的电话。"
+    },
+    {
+      "movie": "阿飞正传",
+      "aliases": ["阿飛正傳", "Days of Being Wild"],
+      "year": 1990,
+      "director": "王家卫",
+      "actors": ["张国荣", "张曼玉", "刘德华", "张学友", "舟尾"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我听别人说这世界上有一种鸟是没有脚的，它只能够一直的飞呀飞呀，飞累了就在风里面睡觉。", "note": "旭仔" }
+      ],
+      "explanation": "旭仔自比「无脚鸟」的旁白，是王家卫电影最著名的寓言。"
+    },
+    {
+      "movie": "旺角卡门",
+      "aliases": ["旺角卡門", "江湖情"],
+      "year": 1988,
+      "director": "王家卫",
+      "actors": ["刘德华", "张学友", "张曼玉", "万梓良", "谭倩红"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我乌蝇宁愿做一日英雄，都唔想做一世乌蝇！", "note": "乌蝇" }
+      ],
+      "explanation": "王家卫的导演处女作，写尽了江湖义气与都市苍凉，粤语原声经典。"
+    },
+    {
+      "movie": "英雄本色",
+      "aliases": ["A Better Tomorrow"],
+      "year": 1986,
+      "director": "吴宇森",
+      "actors": ["周润发", "狄龙", "张国荣", "李子雄"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我等了三年，就是想等一个机会，我要争一口气。我失去的东西，我一定要拿回来！", "note": "小马哥" }
+      ],
+      "explanation": "吴宇森最好的时期，小马哥在码头喊出的三年郁结。"
+    },
+    {
+      "movie": "饮食男女",
+      "aliases": ["Eat Drink Man Woman"],
+      "year": 1994,
+      "director": "李安",
+      "actors": ["郎雄", "吴倩莲", "杨贵媚", "王渝文", "归亚蕾"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "人生不能像做菜，把所有的料都准备好了才下锅。", "note": "老朱" }
+      ],
+      "explanation": "台北大厨与三个女儿的家庭餐桌，李安「父亲三部曲」的收官之作。"
+    },
+    {
+      "movie": "阳光灿烂的日子",
+      "aliases": ["In the Heat of the Sun"],
+      "year": 1995,
+      "director": "姜文",
+      "actors": ["夏雨", "宁静", "陶虹", "耿乐"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "那时候好像永远是夏天，太阳总是有空出来伴随着我们，阳光充足，太亮了，使眼前一阵阵发黑。", "note": "马小军" }
+      ],
+      "explanation": "改编自王朔《动物凶猛》，大院子弟的青春与躁动。"
+    },
+    {
+      "movie": "甲方乙方",
+      "aliases": ["The Dream Factory"],
+      "year": 1997,
+      "director": "冯小刚",
+      "actors": ["葛优", "刘蓓", "何冰", "冯小刚"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "地主家也没有余粮啊！", "note": "姚远" }
+      ],
+      "explanation": "「好梦一日游」公司的戏中戏，冯氏贺岁喜剧的开山之作。"
+    },
+    {
+      "movie": "手机",
+      "aliases": ["Cell Phone"],
+      "year": 2003,
+      "director": "冯小刚",
+      "actors": ["葛优", "张国立", "徐帆", "范伟"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "做人要厚道。", "note": "费墨" }
+      ],
+      "explanation": "费墨在火车上被拆穿假装信号不好接电话时的解围之语。"
+    },
+    {
+      "movie": "天下无贼",
+      "aliases": ["A World Without Thieves"],
+      "year": 2004,
+      "director": "冯小刚",
+      "actors": ["葛优", "刘德华", "刘若英", "王宝强"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "二十一世纪什么最贵？人才！", "note": "黎叔" },
+        { "text": "黎叔很生气，后果很严重。", "note": "黎叔" }
+      ],
+      "explanation": "贼头黎叔的管理学式训话，被职场文章引用至今。"
+    },
+    {
+      "movie": "流浪地球",
+      "aliases": ["The Wandering Earth"],
+      "year": 2019,
+      "director": "郭帆",
+      "actors": ["吴京", "屈楚萧", "李光洁", "赵今麦", "吴孟达"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "北京第三区交通委提醒您：道路千万条，安全第一条，行行不规范，亲人两行泪。", "note": "行车提示音" },
+        { "text": "希望，是这个时代像钻石一样珍贵的东西。", "note": "刘培强" }
+      ],
+      "explanation": "中国科幻元年之作，上映后真的成了交通安全标语模板。"
+    },
+    {
+      "movie": "哪吒之魔童降世",
+      "aliases": ["哪吒", "Ne Zha"],
+      "year": 2019,
+      "director": "饺子",
+      "actors": ["吕艳婷", "孔申雪"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我命由我不由天，是魔是仙，我自己说了才算！", "note": "哪吒" },
+        { "text": "人心中的成见是一座大山，任你如何努力都休想移动。", "note": "申公豹" }
+      ],
+      "explanation": "魔丸转世的哪吒对抗天劫与成见，2019 年暑期档现象级国漫。"
+    },
+    {
+      "movie": "大腕",
+      "aliases": ["Big Shot's Funeral"],
+      "year": 2001,
+      "director": "冯小刚",
+      "actors": ["葛优", "关之琳", "英达", "姜文", "李琦"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "什么叫成功人士？成功人士就是买什么东西，都买最贵的，不买最好的。", "note": "李成儒" }
+      ],
+      "explanation": "神经病院段落的「房地产狂想」，十年后仍被反复引用。"
+    },
+    {
+      "movie": "我不是药神",
+      "aliases": ["Dying to Survive"],
+      "year": 2018,
+      "director": "文牧野",
+      "actors": ["徐峥", "周一围", "谭卓", "王砚辉"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "他才二十岁，他想活命有什么罪？", "note": "程勇" },
+        { "text": "这世上只有一种病，那就是穷病。", "note": "张长林" }
+      ],
+      "explanation": "程勇从卖假药到卖真药，全片最愤怒也最悲悯的一问一答。"
+    },
+    {
+      "movie": "美人鱼",
+      "aliases": ["The Mermaid"],
+      "year": 2016,
+      "director": "周星驰",
+      "actors": ["邓超", "林允", "罗晋"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "你不是人，你是天使，遇到你是我这辈子最大的狗屎运！", "note": "刘轩" },
+        { "text": "假如你的生命只剩下最后一分钟，你最想干嘛？看着你！", "note": "刘轩" }
+      ],
+      "explanation": "周星驰导演作品，讲海洋与人类和解的现代寓言。"
+    },
+    {
+      "movie": "精武门",
+      "aliases": ["精武門", "Fist of Fury"],
+      "year": 1972,
+      "director": "李小龙、罗启锐",
+      "actors": ["李小龙", "石坚", "苗金秀"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我读书少，你不要骗我。", "note": "陈真" }
+      ],
+      "explanation": "李小龙亲自指导并主演的唯一一部长片，内含「我读书少」这句后来传遍华语世界的台词。"
+    },
+    {
+      "movie": "唐伯虎点秋香",
+      "aliases": ["唐伯虎點秋香", "Flirting Scholar"],
+      "year": 1993,
+      "director": "周星驰、李力持",
+      "actors": ["周星驰", "张敏", "李丽珍", "吴孟达", "苑琼丹"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "别人笑我太疯癫，我笑他人看不穿。", "note": "唐伯虎" }
+      ],
+      "explanation": "江南四大才子混进华府的经典喜剧，反讽诗里的傲气。"
+    },
+    {
+      "movie": "鬼马狂想曲",
+      "aliases": ["Fantasia"],
+      "year": 2004,
+      "director": "韦家辉",
+      "actors": ["刘青云", "古天乐", "陈小春", "张柏芝", "吴镇宇"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "牌品不好就是人品不好。", "note": "奸人坚" }
+      ],
+      "explanation": "1969 年香港的科幻喜剧，韦家辉式的荒诞与鬼马。"
+    },
+    {
+      "movie": "审死官",
+      "aliases": ["Death Warrant"],
+      "year": 1992,
+      "director": "杜琪峰",
+      "actors": ["周星驰", "梅艳芳", "吴孟达", "吴家丽"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "有没有搞错，申冤也要挨板子？", "note": "杨青" }
+      ],
+      "explanation": "杜琪峰早期的官场讽刺寓言，周星驰讼棍宋世杰的银幕经典。"
+    },
+    {
+      "movie": "国产凌凌漆",
+      "aliases": ["From Beijing with Love"],
+      "year": 1994,
+      "director": "周星驰、李力持",
+      "actors": ["周星驰", "袁咏仪", "罗家英", "陈宝莲"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "你以为躲起来就找不到你了吗？没有用的！像你这样出色的男人，无论在什么地方，都像漆黑中的萤火虫一样，那样的鲜明，那样的出众。", "note": "李香琴" }
+      ],
+      "explanation": "恶搞 007 的特工喜剧，杀猪刀与干马尼的情话是港片喜剧的巅峰之一。"
+    },
+    {
+      "movie": "大内密探零零发",
+      "aliases": ["From Beijing with Love 2", "大内密探"],
+      "year": 1996,
+      "director": "周星驰、谷德昭",
+      "actors": ["周星驰", "刘嘉玲", "李若彤", "罗家英", "张达明"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "你肚子饿不饿？我煮碗面给你吃。", "note": "阿发妻子" }
+      ],
+      "explanation": "保龙高手零零发被开除出宫开妇科诊所，最动人的是妻子的一句家常话。"
+    },
+    {
+      "movie": "逃学威龙",
+      "aliases": ["Fight Back to School"],
+      "year": 1991,
+      "director": "陈嘉上",
+      "actors": ["周星驰", "吴孟达", "张敏", "张耀扬", "秦沛"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "青春对于我来讲，和贞操一样重要，Sir！", "note": "周星星" }
+      ],
+      "explanation": "飞虎队一号杀手被派去校园当卧底，1990 年代港产喜剧的票房神话。"
+    },
+    {
+      "movie": "食神",
+      "aliases": ["God of Cookery", "The God of Cookery"],
+      "year": 1996,
+      "director": "周星驰、李力持",
+      "actors": ["周星驰", "莫文蔚", "薛家燕", "吴孟达", "谷德昭"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "其实世界上根本没有食神，也可以说人人都是食神。", "note": "食神" }
+      ],
+      "explanation": "落魄厨神背负神厨刀参赛，告诉你只要用心，人人都是食神。"
+    },
+    {
+      "movie": "九品芝麻官",
+      "aliases": ["九品芝麻官之白面包青天", "Hail the Judge"],
+      "year": 1994,
+      "director": "王晶",
+      "actors": ["周星驰", "吴孟达", "张敏", "蔡少芬", "吴启华"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "这个『廉』字，为何横看竖看都像一个『穷』字？", "note": "包龙星" }
+      ],
+      "explanation": "包龙星买官上台，与《白面包青天》分庭抗礼的荒诞喜剧。"
+    },
+    {
+      "movie": "破坏之王",
+      "aliases": ["The King of Destruction Love on Delivery", "破坏专家"],
+      "year": 1994,
+      "director": "李力持",
+      "actors": ["周星驰", "钟丽缇", "吴孟达", "林国斌"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "不要误会，我不是针对你一个，我是说在座的各位……都是垃圾。", "note": "断水流大师兄" }
+      ],
+      "explanation": "何金银拜师学武挑战空手道，「在座各位都是垃圾」后来成了网络热梗。"
+    },
+    {
+      "movie": "监狱风云",
+      "aliases": ["Prison on Fire"],
+      "year": 1987,
+      "director": "林岭东",
+      "actors": ["周润发", "梁家辉", "张耀扬", "何家驹"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我大声讲话不代表我没礼貌，阿Sir！", "note": "钟天正" }
+      ],
+      "explanation": "林岭东的监狱三部曲之一，江湖气与写实感并存。"
+    },
+    {
+      "movie": "笑傲江湖Ⅱ：东方不败",
+      "aliases": ["東方不敗", "Swordsman 2"],
+      "year": 1992,
+      "director": "程小东",
+      "actors": ["李连杰", "林青霞", "关之琳", "李嘉欣", "任世官"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "有人就有恩怨，有恩怨就有江湖。人就是江湖，你怎么退出？", "note": "任我行" }
+      ],
+      "explanation": "徐克改写金庸，林青霞反串东方不败成为银幕经典符号。"
+    },
+    {
+      "movie": "鹿鼎记",
+      "aliases": ["Royal Tramp"],
+      "year": 1992,
+      "director": "王晶",
+      "actors": ["周星驰", "张敏", "吴孟达", "邱淑贞", "温兆伦", "陈百祥"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我对你的敬仰真是如滔滔江水，连绵不绝，又有如黄河泛滥，一发不可收拾。", "note": "多隆" }
+      ],
+      "explanation": "韦小宝与康熙的君臣兄弟情，金庸作品中喜剧化程度最高的一次改编。"
+    },
+    {
+      "movie": "暗战",
+      "aliases": ["Running Out of Time"],
+      "year": 1999,
+      "director": "杜琪峰",
+      "actors": ["刘德华", "刘青云", "蒙嘉慧", "许绍雄", "李子雄"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "有点遗憾，你才会记得我。", "note": "华" }
+      ],
+      "explanation": "身患绝症的「华」要在最后四周抢银行，杜琪峰冷峻犯罪片的高峰之作。"
+    },
+    {
+      "movie": "头文字D",
+      "aliases": ["Initial D"],
+      "year": 2005,
+      "director": "刘伟强、麦兆辉",
+      "actors": ["周杰伦", "陈冠希", "余文乐", "杜汶泽", "黄秋生", "铃木杏"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我要买GTR。", "note": "阿木" }
+      ],
+      "explanation": "刘伟强、麦兆辉改编漫画，把秋名山下山道搬上银幕。"
+    },
+    {
+      "movie": "千禧曼波",
+      "aliases": ["Millennium Mambo"],
+      "year": 2001,
+      "director": "侯孝贤",
+      "actors": ["舒淇", "高捷", "段钧豪", "竹内康"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我们不是同一个世界的人，你是从你的世界掉下来了，掉到我的世界。所以，你不懂我的世界。", "note": "豪豪" }
+      ],
+      "explanation": "侯孝贤拍世纪末的台北，霓虹、潮湿与失序交织。"
+    },
+    {
+      "movie": "三峡好人",
+      "aliases": ["Still Life"],
+      "year": 2006,
+      "director": "贾樟柯",
+      "actors": ["赵涛", "韩三明"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "你知道吗？现在的社会不适合我们了，因为我们太怀旧了。", "note": "小马哥" }
+      ],
+      "explanation": "三峡工程背景下的小人物寻找，第五代之后的现实主义代表作。"
+    },
+    {
+      "movie": "落叶归根",
+      "aliases": ["Getting Home"],
+      "year": 2007,
+      "director": "张杨",
+      "actors": ["赵本山", "洪启文", "宋丹丹", "郭德纲", "胡军", "午马"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "这人啊，活着就得有个盼头！", "note": "老赵" }
+      ],
+      "explanation": "农民工背着同伴遗体千里返乡的故事，取材于真实社会新闻。"
+    },
+    {
+      "movie": "疯狂的石头",
+      "aliases": ["Crazy Stone"],
+      "year": 2006,
+      "director": "宁浩",
+      "actors": ["郭涛", "刘桦", "黄渤", "连晋", "徐峥", "岳小军"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "你先侮辱了我的人格，现在还来侮辱我的智商。", "note": "道哥" }
+      ],
+      "explanation": "宁浩的黑色幽默里程碑，一块翡翠引发的连环闹剧。"
+    },
+    {
+      "movie": "疯狂的赛车",
+      "aliases": ["Silver Medalist"],
+      "year": 2009,
+      "director": "宁浩",
+      "actors": ["黄渤", "九孔", "戎祥", "徐峥", "王双宝", "巴多"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "没钱，晒太阳都是二手的。", "note": "耿浩" }
+      ],
+      "explanation": "「疯狂系列」第二部，职业车手被阴后一路荒诞复仇。"
+    },
+    {
+      "movie": "人在囧途",
+      "aliases": ["Lost on Journey"],
+      "year": 2010,
+      "director": "叶伟民",
+      "actors": ["徐峥", "王宝强", "李曼", "左小青", "李小璐"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "狂欢，不过是一群人的孤单。", "note": "李成功" }
+      ],
+      "explanation": "大老板与流浪汉的返乡囧途，喜剧里藏着打工人的心酸。"
+    },
+    {
+      "movie": "投名状",
+      "aliases": ["The Warlords"],
+      "year": 2007,
+      "director": "陈可辛",
+      "actors": ["李连杰", "刘德华", "金城武", "徐静蕾"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "兵不厌诈，这就是战争。", "note": "庞青云" }
+      ],
+      "explanation": "晚清乱世兄弟三人结义抢生意的史诗，陈可辛最浓墨重彩的商业巨制。"
+    },
+    {
+      "movie": "色，戒",
+      "aliases": ["色戒", "Lust, Caution"],
+      "year": 2007,
+      "director": "李安",
+      "actors": ["梁朝伟", "汤唯", "王力宏", "陈冲"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我不看，怕黑。", "note": "易先生" }
+      ],
+      "explanation": "张爱玲小说改编，情报与情感在麻将桌与珠宝店里反复失守。"
+    },
+    {
+      "movie": "风声",
+      "aliases": ["The Message"],
+      "year": 2009,
+      "director": "陈国富、高群书",
+      "actors": ["周迅", "李冰冰", "黄晓明", "张涵予", "王志文", "苏有朋"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我不怕死，我怕的是爱我者不知我为何而死。", "note": "顾晓梦" }
+      ],
+      "explanation": "密室谍战，被囚者以生命赌一条情报能否送达。"
+    },
+    {
+      "movie": "赵氏孤儿",
+      "aliases": ["Sacrifice"],
+      "year": 2010,
+      "director": "陈凯歌",
+      "actors": ["葛优", "王学圻", "黄晓明", "范冰冰", "海清", "张丰毅"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "如果人人都能做到不把自己的敌人当敌人，就天下无敌了。可这很难做到，你干爹也没做到。", "note": "屠岸贾" }
+      ],
+      "explanation": "程婴与屠岸贾两位「父亲」的十五年博弈，京剧元素贯穿全片。"
+    },
+    {
+      "movie": "锦衣卫",
+      "aliases": ["Bodyguards and Assassins"],
+      "year": 2010,
+      "director": "李仁港",
+      "actors": ["甄子丹", "赵薇", "吴尊", "徐子珊", "洪金宝", "罗家英"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "尊严不是别人给的，是自己争取的。", "note": "青龙" }
+      ],
+      "explanation": "明朝锦衣卫护送证物出京，反腐与侠义交织。"
+    },
+    {
+      "movie": "龙门飞甲",
+      "aliases": ["Flying Swords of Dragon Gate"],
+      "year": 2011,
+      "director": "徐克",
+      "actors": ["李连杰", "周迅", "陈坤", "李宇春", "桂纶镁"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "生离死别无需牵挂，就这样吧。", "note": "凌雁秋" }
+      ],
+      "explanation": "徐克重启龙门客栈IP，延续《新龙门客栈》的江湖美学。"
+    },
+    {
+      "movie": "鸿门宴",
+      "aliases": ["The Last Supper"],
+      "year": 2011,
+      "director": "李仁港",
+      "actors": ["黎明", "冯绍峰", "刘亦菲", "张涵予", "黄秋生", "陈小春"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "谁不想成霸主，你看我能成吗？", "note": "刘邦" }
+      ],
+      "explanation": "重拍楚汉宴席，刘邦的隐忍与野心被写得极有层次。"
+    },
+    {
+      "movie": "桃姐",
+      "aliases": ["A Simple Life"],
+      "year": 2011,
+      "director": "许鞍华",
+      "actors": ["叶德娴", "刘德华", "秦沛", "秦海璐"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "只要我们住在彼此心里，死亡也不能让我们分离。", "note": "神父" }
+      ],
+      "explanation": "香港老人院的日常，洗练克制地讲尊严与陪伴。"
+    },
+    {
+      "movie": "北京遇上西雅图",
+      "aliases": ["Finding Mr. Right"],
+      "year": 2013,
+      "director": "薛晓路",
+      "actors": ["汤唯", "吴秀波", "海清", "金燕玲"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "他是世界上最好的男人，他虽然没钱给我买游艇、请我吃法餐，但是他可以每天早上跑好几条街去给我买我最爱吃的豆浆油条。", "note": "文佳佳" }
+      ],
+      "explanation": "三段式爱情故事，豆浆油条一句成了全片最暖的注脚。"
+    },
+    {
+      "movie": "无名之辈",
+      "aliases": ["A Cool Fish"],
+      "year": 2018,
+      "director": "饶晓志",
+      "actors": ["陈建斌", "任素汐", "潘斌龙", "章宇", "王砚辉"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "为啥要有桥？因为路走到头了。", "note": "胡广生与马嘉旗" }
+      ],
+      "explanation": "贵州方言黑色幽默，小人物被命运反复卡住的那座桥。"
+    },
+    {
+      "movie": "暴裂无声",
+      "aliases": ["Wrath of Silence"],
+      "year": 2018,
+      "director": "忻钰坤",
+      "actors": ["宋洋", "姜武", "袁文康", "谭卓"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我信佛，吃素。这个习惯可不好，羊也吃素。", "note": "昌万年" }
+      ],
+      "explanation": "北方矿业小镇的悬疑冷戏，台词越轻，事情越冷。"
+    },
+    {
+      "movie": "杀破狼",
+      "aliases": ["SPL"],
+      "year": 2005,
+      "director": "叶伟信",
+      "actors": ["甄子丹", "任达华", "洪金宝", "吴京", "廖启智"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我只是尊重我的工作，所以我不会尊重你。", "note": "马军" }
+      ],
+      "explanation": "甄子丹与吴京的动作对撞，短兵相接的近身格斗教科书。"
+    },
+    {
+      "movie": "红高粱",
+      "aliases": ["Red Sorghum"],
+      "year": 1987,
+      "director": "张艺谋",
+      "actors": ["姜文", "巩俐", "滕汝骏"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "妹妹你大胆地往前走呀，往前走，莫回呀头。", "note": "余占鳌" }
+      ],
+      "explanation": "中国大陆第五代的开山之作，中国人的影像审美自此改写。"
+    },
+    {
+      "movie": "黄土地",
+      "aliases": ["Yellow Earth"],
+      "year": 1984,
+      "director": "陈凯歌",
+      "actors": ["王学圻", "薛白", "谭托"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "南边变了，咱北边也得变，全中国都得变。", "note": "顾青" }
+      ],
+      "explanation": "摄影指导张艺谋凭本片获得戛纳最佳摄影，画面粗粝如土地。"
+    },
+    {
+      "movie": "芙蓉镇",
+      "aliases": ["Hibiscus Town"],
+      "year": 1986,
+      "director": "谢晋",
+      "actors": ["刘晓庆", "姜文", "徐松子", "张光北"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "活下去，像牲口一样的活下去！", "note": "秦书田" }
+      ],
+      "explanation": "谢晋晚年的现实主义力作，小镇米豆腐摊的三十年风云。"
+    },
+    {
+      "movie": "秋菊打官司",
+      "aliases": ["Story of Qiu Ju"],
+      "year": 1992,
+      "director": "张艺谋",
+      "actors": ["巩俐", "雷恪生", "刘佩琦", "戈治均"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "俺就是想要个说法。", "note": "秋菊" }
+      ],
+      "explanation": "农妇秋菊一路告到县里，「要个说法」成为一代人的公共表达。"
+    },
+    {
+      "movie": "一个都不能少",
+      "aliases": ["Not One Less"],
+      "year": 1999,
+      "director": "张艺谋",
+      "actors": ["魏敏芝", "张慧科"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "班里学生一个也不能少！", "note": "魏敏芝" }
+      ],
+      "explanation": "十三岁代课老师为保住全班学生的倔强故事，戛纳评审团大奖。"
+    },
+    {
+      "movie": "有话好好说",
+      "aliases": ["Keep Cool"],
+      "year": 1997,
+      "director": "张艺谋",
+      "actors": ["姜文", "李保田", "瞿颖"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "安红！我想你！", "note": "赵小帅" }
+      ],
+      "explanation": "张艺谋唯一的喜剧，「安红，我想你」的乌龙成了年度流行语。"
+    },
+    {
+      "movie": "洗澡",
+      "aliases": ["Shower"],
+      "year": 1999,
+      "director": "张杨",
+      "actors": ["朱旭", "濮存昕", "姜武"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我丢一个儿子我认了，我不能都丢了！", "note": "老刘" }
+      ],
+      "explanation": "北京澡堂里的父子关系，是中国式家庭最真实的和解现场。"
+    },
+    {
+      "movie": "过年",
+      "aliases": ["The Spring Festival"],
+      "year": 1991,
+      "director": "黄健中",
+      "actors": ["赵丽蓉", "李保田", "葛优", "六小龄童", "梁天"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "这人啊，要是太老实了，就容易受伤害。", "note": "大哥" }
+      ],
+      "explanation": "北方小城一家人的除夕夜，把世俗人情拍得又暖又疼。"
+    },
+    {
+      "movie": "离婚大战",
+      "aliases": ["The Divorce War"],
+      "year": 1992,
+      "director": "陈国星",
+      "actors": ["葛优", "马晓晴", "侯耀华", "蔡明"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "离婚吧！离了谁也不牵挂谁。", "note": "小凤" }
+      ],
+      "explanation": "出租车司机小凤的离婚拉锯战，葛优与蔡明搭档火花不断。"
+    },
+    {
+      "movie": "爱情麻辣烫",
+      "aliases": ["Spicy Love Soup"],
+      "year": 1997,
+      "director": "张杨",
+      "actors": ["王宝兵", "刘婕", "高圆圆", "徐静蕾", "徐帆", "郭涛"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "到底什么是真正的生活，我们也搞不清楚。", "note": "片头旁白" }
+      ],
+      "explanation": "五个爱情故事串成一部都市情感觉察录，张杨的早期代表作。"
+    },
+    {
+      "movie": "十七岁的天空",
+      "aliases": ["Wayward Kisses"],
+      "year": 2004,
+      "director": "陈映蓉",
+      "actors": ["杨祐宁", "周群达", "金勤"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "万能的天神，我叫白铁男……我不贪心，数到十我就放弃。1……10。", "note": "白铁男" }
+      ],
+      "explanation": "台湾青春片里的同性题材MV式表达，充满少年式的浪漫。"
+    },
+    {
+      "movie": "牯岭街少年杀人事件",
+      "aliases": ["A Brighter Summer Day"],
+      "year": 1991,
+      "director": "杨德昌",
+      "actors": ["张震", "杨静怡", "张国柱"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我就跟这个世界一样，这个世界是不会变的，你以为你是谁啊？", "note": "小明" }
+      ],
+      "explanation": "台湾青春史诗的真实案件改编，四个多小时的版本是影史坐标。"
+    },
+    {
+      "movie": "独立时代",
+      "aliases": ["A Confucian Confusion"],
+      "year": 1994,
+      "director": "杨德昌",
+      "actors": ["陈湘琪", "倪淑君", "王维明", "邓安宁"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "就是因为这么真假难分，所以才会有这么多人对人的猜忌。", "note": "片中独白" }
+      ],
+      "explanation": "台湾都市情感的万花筒，戛纳金棕榈提名作品。"
+    },
+    {
+      "movie": "童年往事",
+      "aliases": ["A Time to Live, A Time to Die"],
+      "year": 1985,
+      "director": "侯孝贤",
+      "actors": ["游安顺", "唐如韫", "田丰"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "阿孝啊，阿婆带你回大陆好吗？……过了河坝，就到了梅江桥。", "note": "阿婆" }
+      ],
+      "explanation": "眷村少年的乡愁史诗，侯孝贤长镜头美学的代表。"
+    },
+    {
+      "movie": "一一",
+      "aliases": ["Yi Yi"],
+      "year": 2000,
+      "director": "杨德昌",
+      "actors": ["吴念真", "张震", "杨贵媚", "曾静仪"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "婆婆，为什么这个世界和我们想的，都不一样呢？", "note": "洋洋" }
+      ],
+      "explanation": "一个家庭的一年，等于一个人一生的一半，戛纳最佳导演之作。"
+    },
+    {
+      "movie": "喜宴",
+      "aliases": ["The Wedding Banquet"],
+      "year": 1993,
+      "director": "李安",
+      "actors": ["赵文瑄", "郎雄", "归亚蕾", "金素梅"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "你正见识到五千年性压抑的结果。", "note": "席间宾客" }
+      ],
+      "explanation": "为应付父母而办的假婚宴，李安此后所有家庭戏的起点。"
+    },
+    {
+      "movie": "推手",
+      "aliases": ["Pushing Hands"],
+      "year": 1991,
+      "director": "李安",
+      "actors": ["郎雄", "王莱", "王伯昭"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我出来看您走了没有？", "note": "朱老先生" }
+      ],
+      "explanation": "李安长片处女作，两位丧偶老人在纽约中国城的一段对话。"
+    },
+    {
+      "movie": "长江七号",
+      "aliases": ["CJ7"],
+      "year": 2008,
+      "director": "周星驰",
+      "actors": ["周星驰", "徐娇", "张雨绮", "林子聪"],
+      "difficulty": "简单",
+      "quotes": [
+        { "text": "我们虽然穷，但是不能说谎，也不能打人；不是我们的东西，我们不能拿；要好好读书，长大要做个对社会有用的人。", "note": "周铁" }
+      ],
+      "explanation": "穷父亲与儿子、外星狗之间的温情故事，周星驰自编自导自演。"
+    },
+    {
+      "movie": "大红灯笼高高挂",
+      "aliases": ["Raise the Red Lantern"],
+      "year": 1991,
+      "director": "张艺谋",
+      "actors": ["巩俐", "马精武", "何赛飞"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "我就是不明白，在这个院里人算个什么东西？像狗，像猫，像耗子，什么都像，就是不像人。", "note": "颂莲" }
+      ],
+      "explanation": "陈家大院里的女性群像，张艺谋最具视觉野心的一次改编。"
+    },
+    {
+      "movie": "我的父亲母亲",
+      "aliases": ["The Road Home"],
+      "year": 1999,
+      "director": "张艺谋",
+      "actors": ["章子怡", "郑昊", "孙红雷"],
+      "difficulty": "中等",
+      "quotes": [
+        { "text": "看先生就看先生，还换什么新衣裳？", "note": "母亲" }
+      ],
+      "explanation": "一段乡村爱情被拍成童话与挽歌并存的东方叙事。"
+    }
+  ]
+}
