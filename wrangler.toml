@@ -1,0 +1,6 @@
+name = "moviequotequiz"
+compatibility_date = "2025-01-01"
+
+# 将 Vite 构建产物作为静态资源托管
+[assets]
+directory = "./dist"
